@@ -1,4 +1,5 @@
-// Define a local copy of jQuery
+<pre><code class="javascript">
+        // Define a local copy of jQuery
 	jQuery = function( selector, context ) {
 		// The jQuery object is actually just the init constructor 'enhanced'
 		return new jQuery.fn.init( selector, context, rootjQuery );
@@ -33,3 +34,4 @@
 		window.removeEventListener( "load", completed, false );
 		jQuery.ready();
 	};
+</code></pre>
