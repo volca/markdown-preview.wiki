@@ -1,4 +1,4 @@
-<pre><code class="javascript">
+```javascript
         // Define a local copy of jQuery
 	jQuery = function( selector, context ) {
 		// The jQuery object is actually just the init constructor 'enhanced'
@@ -34,4 +34,4 @@
 		window.removeEventListener( "load", completed, false );
 		jQuery.ready();
 	};
-</code></pre>
+```
