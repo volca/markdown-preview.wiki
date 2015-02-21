@@ -1,3 +1,24 @@
+### 0.4
+
+* TODO
+
+### 0.3.4
+
+* H2 and HR tag styles update, to be more close to current github styles. Thanks Lukas238. See #13.
+* Add an option for custom reload time interval. see #12.
+
+### 0.3.2/0.3.3
+
+* Fix Github theme.
+
+### 0.3.1
+
+* Fixed a bug for code highlight.
+
+### 0.3
+
+* Support github flavored markdown.
+* Change the markdown parser from showdown to [marked][marked].
 
 ### 0.2.5
 
