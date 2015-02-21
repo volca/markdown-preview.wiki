@@ -1,6 +1,6 @@
 ### 0.4
 
-* Support MathJax. Thanks #chaserhkj
+* Support MathJax. Thanks [chaserhkj](https://github.com/chaserhkj)
 * Support fast toggle function, see the option "Disable render markdown" at the popup window
 * The custom css size changed from 4k to 8K bytes. see #19
 
