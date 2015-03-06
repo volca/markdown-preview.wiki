@@ -3,11 +3,11 @@
 * Added mermaid graph support.
 * Replaced syntax highlighting with Prism.
 
-Thanks [djmittens](https://github.com/djmittens)
+Thanks [djmittens](https://github.com/djmittens) for the pull request.
 
 ### 0.4
 
-* Support MathJax. Thanks [chaserhkj](https://github.com/chaserhkj)
+* Support MathJax. Thanks [chaserhkj](https://github.com/chaserhkj) for the pull request.
 * Support fast toggle function, see the option "Disable render markdown" at the popup window
 * The custom css size changed from 4k to 8K bytes. see #19
 
