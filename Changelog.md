@@ -1,3 +1,10 @@
+### 0.4.1
+
+* Added mermaid graph support.
+* Replaced syntax highlighting with Prism.
+
+Thanks [djmittens](https://github.com/djmittens)
+
 ### 0.4
 
 * Support MathJax. Thanks [chaserhkj](https://github.com/chaserhkj)
