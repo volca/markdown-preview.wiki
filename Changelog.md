@@ -1,3 +1,7 @@
+### 0.4.2
+
+* Rollback to 0.4 because issue #14.
+
 ### 0.4.1
 
 * Added mermaid graph support.
