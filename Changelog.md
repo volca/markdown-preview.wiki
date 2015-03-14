@@ -1,7 +1,7 @@
 ### 0.4.3
 
 * Optimize auto reload for MathJax
-* optimize highlight code
+* Optimize highlight code
 
 ### 0.4.2
 
