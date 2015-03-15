@@ -1,3 +1,7 @@
+### 0.4.4
+
+Fix a bug for render MathJax.
+
 ### 0.4.3
 
 * Optimize auto reload for MathJax
