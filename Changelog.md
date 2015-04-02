@@ -1,5 +1,8 @@
-### 0.4.4
+### 0.4.5
 
+Page only refresh if the underlying document has actually changed. See #24.
+
+### 0.4.4
 Fix a bug for render MathJax.
 
 ### 0.4.3
