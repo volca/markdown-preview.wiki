@@ -1,6 +1,6 @@
 ### 0.4.5
 
-Page only refresh if the underlying document has actually changed. See [https://github.com/volca/markdown-preview/issues/24|#24].
+Page only refresh if the underlying document has actually changed. See [#24](https://github.com/volca/markdown-preview/issues/24).
 
 ### 0.4.4
 Fix a bug for render MathJax.
