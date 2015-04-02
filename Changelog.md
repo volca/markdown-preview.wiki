@@ -12,7 +12,7 @@ Fix a bug for render MathJax.
 
 ### 0.4.2
 
-* Rollback to 0.4 because issue #14.
+* Rollback to 0.4 because issue [#14](https://github.com/volca/markdown-preview/issues/14).
 
 ### 0.4.1
 
