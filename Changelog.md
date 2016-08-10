@@ -1,3 +1,9 @@
+### 0.5
+
+* Improved MathJax integration. Thanks [ktchu](github.com/ktchu)
+* Improved github flavored markdown support
+* Support file extension .rst. The file extensions option is more easier to use.
+
 ### 0.4.6
 
 Export mhtml file instead html. The stylesheet is inline.
