@@ -1,3 +1,8 @@
+### 0.5.1
+
+* Added option to enable LaTeX delimiters.
+* Disable GFM line breaks.
+
 ### 0.5
 
 * Improved MathJax integration. Thanks [ktchu](github.com/ktchu)
