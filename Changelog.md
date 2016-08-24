@@ -1,3 +1,7 @@
+### 0.5.2
+
+* Fix bug when MathJax is enabled and Markdown contains invalid HTML tags. see #43. Thanks [ktchu](https://github.com/ktchu)
+
 ### 0.5.1
 
 * Added option to enable LaTeX delimiters.
