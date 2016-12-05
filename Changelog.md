@@ -1,3 +1,9 @@
+### 0.5.4 & 0.5.5
+
+* Fix relative image path
+* Allow no space for heading
+* Clean some warning
+
 ### 0.5.3
 
 * Suport php code highlight. see #46
