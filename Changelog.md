@@ -1,3 +1,7 @@
+### 0.5.6
+
+* Add feature "Copy As HTML". see #54
+
 ### 0.5.4 & 0.5.5
 
 * Fix relative image path
