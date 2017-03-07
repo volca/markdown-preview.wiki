@@ -1,3 +1,8 @@
+### 0.5.7
+
+* Fixed a XSS issue, see #60
+* Remove "Export To HTML" function. Use "Print as PDF" instead. see #56
+
 ### 0.5.6
 
 * Add feature "Copy As HTML". see #54
