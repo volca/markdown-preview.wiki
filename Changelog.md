@@ -1,3 +1,7 @@
+### 0.5.8
+
+* Add option "Enable HTML"
+
 ### 0.5.7
 
 * Fixed a XSS issue, see #60
