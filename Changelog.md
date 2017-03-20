@@ -1,3 +1,7 @@
+### 0.6
+
+Support github task list
+
 ### 0.5.8
 
 * Add option "Enable HTML"
