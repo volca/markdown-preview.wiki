@@ -1,3 +1,7 @@
+### 0.6.1
+
+Add new theme YetAnotherGitHub
+
 ### 0.6
 
 Support github task list
