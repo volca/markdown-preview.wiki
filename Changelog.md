@@ -1,3 +1,7 @@
+### 0.6.2
+
+Support extension rmd and Rmd for R language
+
 ### 0.6.1
 
 Add new theme YetAnotherGitHub
