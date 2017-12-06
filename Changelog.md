@@ -1,3 +1,7 @@
+### 0.6.3 && 0.6.4
+
+Add TOC feature. It's optional.
+
 ### 0.6.2
 
 Support extension rmd and Rmd for R language
