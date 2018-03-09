@@ -1,3 +1,7 @@
+#### 0.6.5
+
+minor change for theme YetAnotherGithub
+
 ### 0.6.3 && 0.6.4
 
 Add TOC feature. It's optional.
