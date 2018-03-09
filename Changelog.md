@@ -1,4 +1,4 @@
-#### 0.6.5
+### 0.6.5
 
 minor change for theme YetAnotherGithub
 
