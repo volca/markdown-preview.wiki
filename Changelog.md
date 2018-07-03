@@ -1,3 +1,7 @@
+### 0.6.6
+
+Fixes a bug for header rendering see [#87]
+
 ### 0.6.5
 
 minor change for theme YetAnotherGithub
