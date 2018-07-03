@@ -1,6 +1,6 @@
 ### 0.6.6
 
-Fixes a bug for header rendering see [#87](/issues/87)
+Fixes a bug for header rendering see [#87](/volca/markdown-preview/issues/87)
 
 ### 0.6.5
 
