@@ -1,4 +1,8 @@
-#### 0.6.7
+### 0.6.8
+
+Support Flow and Sequence. Thanks for the PR from @zgce
+
+### 0.6.7
 
 Fix bug for jump to anchor see #88
 
