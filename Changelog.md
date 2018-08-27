@@ -1,3 +1,7 @@
+### 0.7.0
+
+It's not a compatible release. Replace MathJax with Katex. Thanks for the PR from @zgce
+
 ### 0.6.8
 
 Support Flow and Sequence. Thanks for the PR from @zgce
