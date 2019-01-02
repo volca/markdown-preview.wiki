@@ -1,3 +1,7 @@
+### 0.7.2
+
+Fixes #95 fix conflict with Evernote Web Clip extension
+
 ### 0.7.0
 
 It's not a compatible release. Replace MathJax with Katex. Thanks for the PR from @zgce
