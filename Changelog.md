@@ -1,3 +1,7 @@
+### 0.7.3
+
+Update marked.js to v0.6.0. Improve rendering GFM
+
 ### 0.7.2
 
 Fixes #95 fix conflict with Evernote Web Clip extension
