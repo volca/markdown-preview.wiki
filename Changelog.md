@@ -1,3 +1,7 @@
+### 0.7.4
+
+Restore feature math/sequence/flow
+
 ### 0.7.3
 
 Update marked.js to v0.6.0. Improve rendering GFM
