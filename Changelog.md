@@ -1,3 +1,7 @@
+### 0.7.5
+
+Add a button to remove custom theme
+
 ### 0.7.4
 
 Restore feature math/sequence/flow
