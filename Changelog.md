@@ -1,3 +1,10 @@
+### 0.7.6
+
+* Fixes the prepareHtml will be crash when use puml in GFM
+* Fixes cannot correctly handle multi-line math formulas
+
+see PR #100
+
 ### 0.7.5
 
 Add a button to remove custom theme
