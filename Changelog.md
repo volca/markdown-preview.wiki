@@ -1,3 +1,7 @@
+### 0.7.7
+
+* Support for math syntax used in GitLab markdown see PR #108
+
 ### 0.7.6
 
 * Fixes the prepareHtml will be crash when use puml in GFM
