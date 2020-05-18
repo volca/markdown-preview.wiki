@@ -1,3 +1,7 @@
+### 0.7.8
+
+* Fixes "Auto reload" feature not work with Chrome 81 see #109
+
 ### 0.7.7
 
 * Support for math syntax used in GitLab markdown see PR #108
