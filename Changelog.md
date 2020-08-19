@@ -1,3 +1,7 @@
+### 0.7.9
+
+* Add support for render Mermaid. see #111
+
 ### 0.7.8
 
 * Fixes "Auto reload" feature not work with Chrome 81 see #109
