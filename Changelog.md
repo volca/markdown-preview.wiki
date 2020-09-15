@@ -1,3 +1,7 @@
+### 0.7.10
+
+* Update `marked.js` and `highlight.js`
+
 ### 0.7.9
 
 * Add support for render Mermaid. see #111
