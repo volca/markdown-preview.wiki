@@ -1,6 +1,6 @@
 ### 0.7.11
 
-* Fix highlight bug. see #116
+* Fix highlight code bug. see #116
 
 ### 0.7.10
 
