@@ -1,3 +1,7 @@
+### 0.7.11
+
+* Fix highlight bug. see #116
+
 ### 0.7.10
 
 * Update `marked.js` and `highlight.js`
