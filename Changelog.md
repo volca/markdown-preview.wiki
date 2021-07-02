@@ -1,3 +1,8 @@
+### 0.7.13
+
+* Add css for "Copy as HTML" function
+* Update marked.js to v2.1.3
+
 ### 0.7.11
 
 * Fix highlight code bug. see #116
