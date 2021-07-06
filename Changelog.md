@@ -1,6 +1,10 @@
+### 0.7.14
+
+* Add CSS for TOC when "Copy as HTML" see #123
+
 ### 0.7.13
 
-* Add css for "Copy as HTML" function
+* Add CSS for "Copy as HTML" function
 * Update marked.js to v2.1.3
 
 ### 0.7.11
