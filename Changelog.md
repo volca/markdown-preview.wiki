@@ -1,3 +1,11 @@
+### 0.7.16 ###
+
+* Fixes duplicate render TOC when auto reload is enabled see #125
+
+### 0.7.15
+
+* Refactor TOC
+
 ### 0.7.14
 
 * Add CSS for TOC when "Copy as HTML" see #123
