@@ -1,3 +1,11 @@
+### 0.7.18 ###
+
+update mermaid.js to latest
+
+### 0.7.17 ###
+
+* Fixes "Copy as HTML" with custom CSS
+
 ### 0.7.16 ###
 
 * Fixes duplicate render TOC when auto reload is enabled see #125
