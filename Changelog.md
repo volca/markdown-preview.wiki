@@ -1,4 +1,8 @@
-### 0.7.18 ###
+### 0.7.20 ###
+
+see # 131 Fix minor bug for render math codes
+
+### 0.7.18 & 0.7.19 ###
 
 update mermaid.js to latest
 
