@@ -1,3 +1,7 @@
+### 0.7.22 ###
+
+Fix unicode punctuation delimiter
+
 ### 0.7.20 ###
 
 see # 131 Fix minor bug for render math codes
