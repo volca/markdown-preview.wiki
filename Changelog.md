@@ -1,3 +1,8 @@
+### 0.8.0 ###
+
+* Migrate to chrome extension manifest v3
+* Fixes a bug for highlight c codes
+
 ### 0.7.22 ###
 
 Fix unicode punctuation delimiter
