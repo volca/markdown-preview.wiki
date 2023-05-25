@@ -1,3 +1,10 @@
+### 0.8.1 ###
+
+* Update mermaid to v10.2.0
+* Update katex to latest version
+* Update marked to v5.0.2
+* Remove supports for sequence, puml and flow. Use mermaid instead
+
 ### 0.8.0 ###
 
 * Migrate to chrome extension manifest v3
