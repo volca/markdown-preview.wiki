@@ -1,3 +1,7 @@
+### 0.8.2 ###
+
+Restore plantuml rendering capability, see #148
+
 ### 0.8.1 ###
 
 * Update mermaid to v10.2.0
