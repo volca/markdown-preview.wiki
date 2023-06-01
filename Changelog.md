@@ -1,3 +1,7 @@
+### 0.8.3 ###
+
+Fixes a bug for highlight code. see #150
+
 ### 0.8.2 ###
 
 Restore plantuml rendering capability, see #148
