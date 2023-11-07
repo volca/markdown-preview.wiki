@@ -1,3 +1,8 @@
+### 0.8.4 ###
+
+* Add more description for options
+* Update libs - mermaid, marked
+
 ### 0.8.3 ###
 
 Fixes a bug for highlight code. see #150
