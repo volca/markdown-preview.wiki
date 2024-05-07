@@ -1,3 +1,7 @@
+### 0.8.6 ###
+
+Fixes a bug for render katex. see #156
+
 ### 0.8.4 ###
 
 * Add more description for options
