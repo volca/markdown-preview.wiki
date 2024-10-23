@@ -1,3 +1,7 @@
+### 0.8.7 ###
+
+Update mermaid lib for security fix, see #157
+
 ### 0.8.6 ###
 
 Fixes a bug for render katex. see #156
