@@ -1,3 +1,8 @@
+### 0.8.8 ###
+
+* Supports add custom CSS path. See #19
+* Fix a bug for render mermaid. See #158
+
 ### 0.8.7 ###
 
 Update mermaid lib for security fix, see #157
