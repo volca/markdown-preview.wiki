@@ -1,3 +1,8 @@
+### 0.8.9 ###
+
+* Update marked lib. See #159
+* Fix a bug for clear custom CSS paths
+
 ### 0.8.8 ###
 
 * Supports add custom CSS path. See #19
