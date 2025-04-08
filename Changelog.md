@@ -1,3 +1,9 @@
+### 0.8.10 ###
+
+* Compatible with Chrome 136
+* Update mermaid lib
+* Update marked lib
+
 ### 0.8.9 ###
 
 * Update marked lib. See #159
