@@ -1,3 +1,7 @@
+### 0.8.12 ###
+
+* Fix a bug for "table of contents"
+
 ### 0.8.10 ###
 
 * Compatible with Chrome 136
