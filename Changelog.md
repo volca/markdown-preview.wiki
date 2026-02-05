@@ -1,3 +1,7 @@
+### 0.8.13 ###
+
+* Fix a bug for load fonts of Katex
+
 ### 0.8.12 ###
 
 * Fix a bug for "table of contents"
