@@ -1,3 +1,7 @@
+### 0.8.14 ###
+
+Bump mermaid from 11.12.2 to 11.15.0
+
 ### 0.8.13 ###
 
 * Fix a bug for load fonts of Katex
