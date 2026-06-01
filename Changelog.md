@@ -1,3 +1,7 @@
+### 0.8.15 ###
+
+Fix a bug for the tag style
+
 ### 0.8.14 ###
 
 Bump mermaid from 11.12.2 to 11.15.0
