@@ -1,3 +1,7 @@
+### 0.8.16 ###
+
+avoid freeze when parse inline math string
+
 ### 0.8.15 ###
 
 Fix a bug for the tag style
